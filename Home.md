@@ -4,7 +4,7 @@
 This project tries to detect intros of tv series by comparing two episodes of the same series and trying to find the
 largest common subset of frames with a bit of fuzziness.
 
-##Windows Install
+## Windows Install
 
 **Requirements:**
 - You Will Need Powershell (Comes with Windows)
@@ -22,6 +22,9 @@ largest common subset of frames with a bit of fuzziness.
  4. Set your windows enviroment variables, select the second category, $path, then add your ffmpeg path IE. C:\Tools\ffmpeg. 
 
 **Click Save Then shutdown and re-start powershell.**
+
+**NOTE: Check to make sure its working by typing in `ffmpeg` and if it loads great your set if not check your steps.**
+
  5. Go to C:\YOUR GITCLONE REPO DIRECTORY\ IE. cd `C:\Tools\tv-intro-detection`
  6. We need to install the requirments. `pip install -r requirements.txt`
  7. Now we need to set the enviroment variable
@@ -30,4 +33,5 @@ largest common subset of frames with a bit of fuzziness.
        `$env:JELLYFIN_PASSWORD="YOUR-ADMIN-USERNAME-PASSWORD"`
 
     **JUST A NOTE WHEN YOU CLOSE POWERSHELL THESE ENV WILL NO LONGER BE THERE.**
- 8. 
+ 8. Run `python jellyfin.py -j -d -l`
+ 9. If it start running through your directories successfully then sip a cup of coffee and enjoy!
