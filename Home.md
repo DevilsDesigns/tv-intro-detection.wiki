@@ -9,7 +9,7 @@ Each frame from the first quarter of each episode is extracted and a hash (https
 In pairs the longest identical string is searched from the two video hashes.<br>
 Assumption: this is the intro
 
-###How the script finds your videos
+### How the script finds your videos
 
 When using jellyfin.py, the script queries the jellyfin server and is sent a list of all the tv shows in your library. With that list of shows, it then queries the jellyfin server for the seasons and episodes for each of the shows. Included in the results of those queries is the location on the filesystem for each item (show, season, episode).
 
